@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff3e8">
+<title>For Bae 🩷 — A Little Love Scrapbook</title>
+<style>
+:root{--paper:#fffaf1;--pink:#f4a6b9;--rose:#c95f79;--ink:#634b48;--peach:#f8d8c4;--yellow:#f7e7a8;--green:#dce8d3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,'Times New Roman',serif;background:#f8eee5;background-image:radial-gradient(#d7b9a7 0.6px,transparent .6px);background-size:13px 13px}
+nav{position:sticky;top:0;z-index:5;background:#fffaf1eF;backdrop-filter:blur(10px);border-bottom:2px dashed #e6c5b7;padding:12px 8px;display:flex;justify-content:center;gap:17px;flex-wrap:wrap}
+nav a{font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a85b6d;text-decoration:none}
+main{max-width:850px;margin:auto;padding:18px 18px 55px}
+section{position:relative;margin:26px auto;padding:48px 28px;text-align:center;background:var(--paper);border:1px solid #ead8c8;box-shadow:4px 6px 0 #e8d3c4;border-radius:4px;transform:rotate(-.25deg)}
+section:nth-of-type(even){transform:rotate(.3deg)}
+.tape{position:absolute;width:95px;height:25px;top:-11px;left:calc(50% - 47px);background:#f5c5ca;opacity:.8;transform:rotate(-3deg);box-shadow:0 1px 2px #b78b7a33}
+.kicker{font:10px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#b77978}
+h1{font-size:clamp(43px,9vw,78px);line-height:.98;color:var(--rose);font-weight:normal;margin:18px 0}
+h2{font-size:clamp(29px,5vw,43px);font-weight:normal;color:var(--rose);margin:10px 0 14px}
+p{line-height:1.85}.lead{max-width:560px;margin:15px auto;color:#8d6b65}
+.stamp{display:inline-block;border:1px solid #d98c9c;color:#b85e77;border-radius:50%;padding:12px 10px;transform:rotate(-12deg);font:11px Arial,sans-serif;letter-spacing:.1em;margin:12px}
+button{border:1px solid #c97588;border-radius:3px;background:#d98296;color:white;padding:12px 20px;font:12px Arial,sans-serif;letter-spacing:.05em;cursor:pointer;box-shadow:3px 3px 0 #e9c5b9}
+button:hover{transform:translateY(-2px)}.outline{background:#fffaf1;color:#b45c73}
+.heart{font-size:28px;color:#d98296;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.15)}}
+.card{background:#fffdf8;border:1px solid #ead8c8;padding:22px;max-width:640px;margin:20px auto;box-shadow:2px 3px 0 #ead8c8}
+.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;max-width:570px;margin:24px auto}
+.timebox{background:#fff3ed;border:1px dashed #dba8a4;padding:13px 4px}
+.timebox strong{display:block;font-size:clamp(23px,5vw,35px);font-weight:normal;color:#b95f78}
+.timebox span{font:9px Arial,sans-serif;letter-spacing:.12em;color:#a77b72}
+.scraps{display:grid;grid-template-columns:repeat(2,1fr);gap:13px;margin-top:23px}
+.scrap{min-height:120px;padding:20px 15px;background:#fff2ee;border:1px solid #edcfc4;display:flex;align-items:center;justify-content:center;line-height:1.65;transform:rotate(-1deg)}
+.scrap:nth-child(even){background:#f4f5e9;transform:rotate(1.2deg)}.scrap:nth-child(3n){background:#fff7d9}
+.moon{width:105px;height:105px;border-radius:50%;margin:25px auto;background:radial-gradient(circle at 35% 35%,#fff 0 8%,#ffe8c8 9% 45%,#edc3b0 70%);box-shadow:0 0 25px #e9c9ad}
+.answers{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.result{min-height:28px;color:#b65d75;margin-top:15px}
+.wheel-wrap{width:min(280px,80vw);margin:24px auto;position:relative}.wheel-wrap canvas{width:100%;height:auto;display:block}.pointer{position:absolute;top:-7px;left:50%;transform:translateX(-50%);color:#b65d75;font-size:25px}
+.letter{text-align:left;max-width:620px;margin:20px auto;line-height:2;font-size:17px;white-space:pre-line}
+footer{text-align:center;padding:25px 10px 40px;color:#a77b72;font:11px Arial,sans-serif}
+@media(max-width:520px){nav{gap:10px}nav a{font-size:9px}section{padding:43px 18px}.timer{gap:5px}.scraps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><a href="#home">Our story</a><a href="#time">Time</a><a href="#miss">Little things</a><a href="#moon">Same moon</a><a href="#quiz">Quiz</a><a href="#date">Date wheel</a><a href="#letter">Letter</a></nav>
+<main>
+<section id="home"><div class="tape"></div><div class="kicker">A tiny scrapbook made with a very full heart</div><div class="stamp">JUST FOR YOU<br>♡</div><div class="heart">♡</div>
+<h1>For Bae 🩷</h1><p class="lead">No matter the distance - my heart still chose you everyday.</p>
+<p style="font-size:14px;color:#ad7772">A little piece of my heart, collected just for you.</p><button onclick="document.querySelector('#letter').scrollIntoView()">Open your little surprise ↓</button></section>
+
+<section id="time"><div class="tape"></div><div class="kicker">Our story, one second at a time</div><h2>Since November 24, 2026</h2><p class="lead">Every second since our beginning is another little page in our story.</p>
+<div class="timer"><div class="timebox"><strong id="days">—</strong><span>DAYS</span></div><div class="timebox"><strong id="hours">—</strong><span>HOURS</span></div><div class="timebox"><strong id="minutes">—</strong><span>MINUTES</span></div><div class="timebox"><strong id="seconds">—</strong><span>SECONDS</span></div></div><p style="font-size:12px;color:#ad7772">And counting… always. ♡</p></section>
+
+<section id="miss"><div class="tape"></div><div class="kicker">Little things I keep close</div><h2>Things I Adore About You</h2><p class="lead">Some of my favorite things aren't things at all. They're you.</p>
+<div class="scraps"><div class="scrap">♡ Your laugh — I hope I get to hear it a thousand more times.</div><div class="scrap">♡ Your voice, especially during our long conversations.</div><div class="scrap">♡ Your smile that makes an ordinary day feel special.</div><div class="scrap">♡ The way we can talk and lose track of time.</div><div class="scrap">♡ All the little details that make you who you are.</div><div class="scrap">♡ The feeling that, even from far away, we're close.</div></div></section>
+
+<section id="moon"><div class="tape"></div><div class="kicker">A note from under the same sky</div><h2>Look Up Tonight</h2><div class="moon"></div><p class="lead">We might be in different places, but we're under the same sky. If you ever miss me, look at the moon and remember there's someone out here wishing he could be right beside you.</p><div class="heart">☾</div></section>
+
+<section id="quiz"><div class="tape"></div><div class="kicker">A tiny test of my heart</div><h2>How Well Do You Know Me?</h2><div class="card"><div id="question" style="font-size:20px;margin-bottom:18px">What's my favorite place to be?</div><div class="answers" id="answers"><button class="outline" onclick="answer(false)">Anywhere else</button><button class="outline" onclick="answer(true)">Right beside you</button><button class="outline" onclick="answer(false)">On the moon</button></div><div class="result" id="quizResult"></div><button class="outline" id="nextQ" style="display:none" onclick="nextQuestion()">Next question ♡</button></div></section>
+
+<section id="date"><div class="tape"></div><div class="kicker">For the next page of our story</div><h2>Our Next Little Adventure</h2><p class="lead">Spin the wheel and let it choose what we do on our next date.</p><div class="wheel-wrap"><div class="pointer">▼</div><canvas id="wheelCanvas" width="600" height="600"></canvas></div><button onclick="spinWheel()">Spin for our date ♡</button><div class="result" id="wheelResult"></div></section>
+
+<section id="letter"><div class="tape"></div><div class="kicker">Keep this page for the days you need it</div><h2>A Letter For My Bae</h2><div class="card"><p class="letter">My Bae 🩷,
+
+No matter the distance - my heart still chose you everyday.
+
+I wish I could put every feeling into words, but sometimes even the longest message won't be enough. You have become one of the sweetest parts of my days. The calls, the laughter, the little updates, and all those ordinary moments mean more to me than you probably know.
+
+Even when I can't be right next to you, I hope you never question how much you mean to me. Distance may keep our hands apart for a while, but it doesn't get to decide where my heart belongs.
+
+I want more sunsets, more spontaneous adventures, more silly conversations, more hugs that last a little too long, and more memories with you.
+
+Thank you for being you. I'm happy our paths crossed, and I'm excited for every page we haven't written yet.
+
+With all my love,
+
+Phyo Wai Htun ♡</p><button onclick="showSecret()">P.S. there's one more thing…</button><div class="result" id="secret"></div></div></section>
+</main>
+<footer>Collected moments. Endless love. ♡<br>Made especially for Bae 🩷 — Phyo Wai Htun</footer>
+<script>
+const START_DATE="2026-11-24T00:00:00";
+function updateTimer(){const start=new Date(START_DATE),now=new Date();if(start>now){["days","hours","minutes","seconds"].forEach(x=>document.getElementById(x).textContent="♡");return}let n=Math.floor((now-start)/1000);document.getElementById("days").textContent=Math.floor(n/86400).toLocaleString();document.getElementById("hours").textContent=Math.floor(n%86400/3600);document.getElementById("minutes").textContent=Math.floor(n%3600/60);document.getElementById("seconds").textContent=n%60}updateTimer();setInterval(updateTimer,1000);
+const questions=[{q:"What's my favorite place to be?",a:["Anywhere else","Right beside you","On the moon"],c:1,r:"Exactly. Anywhere is my favorite place when you're there. ♡"},{q:"What do I want more of with you?",a:["More adventures","More quiet moments","All of the above"],c:2,r:"All of it — the big adventures and the ordinary days."},{q:"What can make my day better so easily?",a:["Hearing your voice","A random snack","A long nap"],c:0,r:"Your voice. Even a short call can make me smile."}];let qi=0;
+function renderQ(){let q=questions[qi];document.getElementById("question").textContent=q.q;document.getElementById("answers").innerHTML=q.a.map((a,i)=>`<button class="outline" onclick="answer(${i===q.c})">${a}</button>`).join("");document.getElementById("quizResult").textContent="";document.getElementById("nextQ").style.display="none"}
+function answer(ok){document.getElementById("quizResult").textContent=ok?questions[qi].r:"Cute try! Have another guess, Bae. ♡";document.getElementById("nextQ").style.display="inline-block"}function nextQuestion(){qi=(qi+1)%questions.length;renderQ()}
+const labels=["Coffee date ☕","Sunset walk 🌅","Movie night 🎬","Long drive 🚗","Picnic date 🧺","Surprise hug 🤍","Try something new ✨","Just us 💗"],cv=document.getElementById("wheelCanvas"),ctx=cv.getContext("2d");let rotation=0,spinning=false;
+function drawWheel(){let arc=2*Math.PI/labels.length;ctx.clearRect(0,0,600,600);labels.forEach((s,i)=>{let a=rotation+i*arc-Math.PI/2;ctx.beginPath();ctx.moveTo(300,300);ctx.arc(300,300,280,a,a+arc);ctx.closePath();ctx.fillStyle=["#f5c4c9","#f8e7b0","#dce8d3","#f7d7c3"][i%4];ctx.fill();ctx.strokeStyle="#fffaf1";ctx.lineWidth=5;ctx.stroke();ctx.save();ctx.translate(300,300);ctx.rotate(a+arc/2);ctx.textAlign="right";ctx.fillStyle="#694b4a";ctx.font="bold 19px Arial";ctx.fillText(s,255,7);ctx.restore()});ctx.beginPath();ctx.arc(300,300,43,0,Math.PI*2);ctx.fillStyle="#fffaf1";ctx.fill();ctx.fillStyle="#bd6279";ctx.font="30px Georgia";ctx.textAlign="center";ctx.fillText("♡",300,311)}drawWheel();
+function spinWheel(){if(spinning)return;spinning=true;document.getElementById("wheelResult").textContent="";let start=rotation,extra=Math.PI*2*(5+Math.random()*4)+Math.random()*Math.PI*2,duration=4200,begin=performance.now();function frame(now){let t=Math.min(1,(now-begin)/duration);rotation=start+extra*(1-Math.pow(1-t,4));drawWheel();if(t<1)requestAnimationFrame(frame);else{spinning=false;let arc=2*Math.PI/labels.length,normalized=((Math.PI*2-(rotation%(Math.PI*2)))%(Math.PI*2)),idx=Math.floor(normalized/arc)%labels.length;document.getElementById("wheelResult").textContent="Our date is: "+labels[idx]+" ♡"}}requestAnimationFrame(frame)}
+function showSecret(){document.getElementById("secret").textContent="One more thing, Bae: if I had to choose all over again, in every lifetime and every distance, I'd still choose you. I love you. ♡"}
+</script>
+</body></html>
