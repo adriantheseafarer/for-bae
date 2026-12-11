@@ -45,7 +45,7 @@ footer{text-align:center;padding:25px 10px 40px;color:#a77b72;font:11px Arial,sa
 <h1>For Bae 🩷</h1><p class="lead">No matter the distance - my heart still chose you everyday.</p>
 <p style="font-size:14px;color:#ad7772">A little piece of my heart, collected just for you.</p><button onclick="document.querySelector('#letter').scrollIntoView()">Open your little surprise ↓</button></section>
 
-<section id="time"><div class="tape"></div><div class="kicker">Our story, one second at a time</div><h2>Since November 24, 2026</h2><p class="lead">Every second since our beginning is another little page in our story.</p>
+<section id="time"><div class="tape"></div><div class="kicker">Our story, one second at a time</div><h2>Since November 29, 2026</h2><p class="lead">Every second since our beginning is another little page in our story.</p>
 <div class="timer"><div class="timebox"><strong id="days">—</strong><span>DAYS</span></div><div class="timebox"><strong id="hours">—</strong><span>HOURS</span></div><div class="timebox"><strong id="minutes">—</strong><span>MINUTES</span></div><div class="timebox"><strong id="seconds">—</strong><span>SECONDS</span></div></div><p style="font-size:12px;color:#ad7772">And counting… always. ♡</p></section>
 
 <section id="miss"><div class="tape"></div><div class="kicker">Little things I keep close</div><h2>Things I Adore About You</h2><p class="lead">Some of my favorite things aren't things at all. They're you.</p>
@@ -75,7 +75,7 @@ Phyo Wai Htun ♡</p><button onclick="showSecret()">P.S. there's one more thing�
 </main>
 <footer>Collected moments. Endless love. ♡<br>Made especially for Bae 🩷 — Phyo Wai Htun</footer>
 <script>
-const START_DATE="2026-11-24T00:00:00";
+const START_DATE="2026-11-29T00:00:00";
 function updateTimer(){const start=new Date(START_DATE),now=new Date();if(start>now){["days","hours","minutes","seconds"].forEach(x=>document.getElementById(x).textContent="♡");return}let n=Math.floor((now-start)/1000);document.getElementById("days").textContent=Math.floor(n/86400).toLocaleString();document.getElementById("hours").textContent=Math.floor(n%86400/3600);document.getElementById("minutes").textContent=Math.floor(n%3600/60);document.getElementById("seconds").textContent=n%60}updateTimer();setInterval(updateTimer,1000);
 const questions=[{q:"What's my favorite place to be?",a:["Anywhere else","Right beside you","On the moon"],c:1,r:"Exactly. Anywhere is my favorite place when you're there. ♡"},{q:"What do I want more of with you?",a:["More adventures","More quiet moments","All of the above"],c:2,r:"All of it — the big adventures and the ordinary days."},{q:"What can make my day better so easily?",a:["Hearing your voice","A random snack","A long nap"],c:0,r:"Your voice. Even a short call can make me smile."}];let qi=0;
 function renderQ(){let q=questions[qi];document.getElementById("question").textContent=q.q;document.getElementById("answers").innerHTML=q.a.map((a,i)=>`<button class="outline" onclick="answer(${i===q.c})">${a}</button>`).join("");document.getElementById("quizResult").textContent="";document.getElementById("nextQ").style.display="none"}
